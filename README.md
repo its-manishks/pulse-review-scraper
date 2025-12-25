@@ -18,6 +18,7 @@ and outputs the results in a structured JSON format.
 ---
 
 ## Folder Structure
+```text
 pulse-review-scraper/
 │
 ├── scraper.py
@@ -25,7 +26,7 @@ pulse-review-scraper/
 ├── README.md
 └── output/
     └── sample_reviews.json
-
+```
 ---
 
 ## Setup Instructions
@@ -80,3 +81,4 @@ Each review contains:
 ## Author Notes
 This solution focuses on correctness, clarity, and maintainability while meeting all
 assignment requirements.
+
